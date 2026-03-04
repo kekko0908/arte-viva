@@ -75,7 +75,7 @@ export function ArtistDetails() {
 
       {/* Navigation Tabs */}
       {hasCollections && (
-        <div className="sticky top-24 z-30 bg-neutral-950/80 backdrop-blur-md border-y border-white/10 mb-16">
+        <div className="sticky top-[60px] z-30 bg-neutral-950/80 backdrop-blur-md border-y border-white/10 mb-16">
           <div className="max-w-7xl mx-auto px-8 md:px-16 flex justify-center">
             <button
               onClick={() => setActiveTab('collections')}
