@@ -38,7 +38,7 @@ export function ArtistsPage() {
         </motion.h1>
 
         {/* Filters */}
-        <div className="sticky top-24 z-30 bg-neutral-950/80 backdrop-blur-md py-6 mb-16 border-b border-white/10">
+        <div className="sticky top-[60px] z-30 bg-neutral-950/80 backdrop-blur-md py-6 mb-16 border-b border-white/10">
           <div className="flex flex-col md:flex-row gap-6 items-center justify-between">
             
             {/* Search */}
